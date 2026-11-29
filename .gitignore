@@ -1,0 +1,22 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Trae / editor local state
+.trae/
+.idea/
+.vscode/
+
+# Toolkit runtime memory (per-project, generated at runtime)
+.aidt/
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
+temp/
+
+# Office temp files
+~$*
