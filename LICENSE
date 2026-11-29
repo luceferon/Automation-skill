@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 luceferon
+Copyright (c) 2026 Global AI Development Toolkit for Trae contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Third-party attribution
+=======================
+
+This toolkit adapts ideas and workflow patterns from several open-source
+projects. All adapted material is an original reformulation; no third-party
+prose is reproduced verbatim. See skills/ai-dev-toolkit/references/sources.md
+for the full provenance and the license note that applies to each source
+project (including MIT, Apache-2.0, and CC BY-SA 4.0 sources).
